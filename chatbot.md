@@ -2,6 +2,26 @@
 
 # chatbot
 
+<a id="chatbot.set_model"></a>
+
+#### set\_model
+
+```python
+def set_model(update: Update, context: CallbackContext) -> None
+```
+
+Set the model to be used by the chatbot.
+
+<a id="chatbot.split_message"></a>
+
+#### split\_message
+
+```python
+def split_message(text, max_length=TELEGRAM_MAX_MESSAGE_LENGTH)
+```
+
+Splits a long message into multiple messages of a maximum length.
+
 <a id="chatbot.echo"></a>
 
 #### echo
