@@ -43,6 +43,16 @@ Submits a message to either ChatGPT or Gemini API based on the specified model t
 
 # chatbot
 
+<a id="chatbot.set_bot_commands"></a>
+
+#### set\_bot\_commands
+
+```python
+def set_bot_commands(bot)
+```
+
+Sets the bot's menu commands.
+
 <a id="chatbot.set_model"></a>
 
 #### set\_model
@@ -62,6 +72,16 @@ def split_message(text, max_length=TELEGRAM_MAX_MESSAGE_LENGTH)
 ```
 
 Splits a long message into multiple messages of a maximum length.
+
+<a id="chatbot.escape_markdown_v2"></a>
+
+#### escape\_markdown\_v2
+
+```python
+def escape_markdown_v2(text)
+```
+
+Escapes reserved characters for Telegram's MarkdownV2.
 
 <a id="chatbot.echo"></a>
 
