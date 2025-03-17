@@ -53,10 +53,14 @@ def echo(update, context)
 
 Echo the user message in lowercase.
 
-:param: args[0] as message
-:return: lowercase of the message
-:rtype: send_message
+**Arguments**:
 
+- `update` (`str`): Make update.message.text to upper case
+- `context` (`str`): Reply with context
+
+**Returns**:
+
+`str`: lowercase of the message
 
 <a id="chatbot.help_command"></a>
 
@@ -76,11 +80,12 @@ A placeholder when the command /help is issued.
 def hello(update: Update, context: CallbackContext) -> None
 ```
 
-Greetings with hello with /hello <keyword>.
+Greetings with hello with /hello "keyword".
 
-:param: None
-:return context: Good day, <keyword>!
+**Arguments**:
 
+- `update` (`str`): not using the input for this function
+- `context` (`str`): Reply with Good day, "keyword"!
 
 <a id="chatbot.add"></a>
 
@@ -92,10 +97,10 @@ def add(update: Update, context: CallbackContext) -> None
 
 Add a message to DB when the command /add is issued.
 
-:param: args[0] as the keyword
-:return: You have said args[0] for <value> times.
-:rtype: reply_text
+**Arguments**:
 
+- `update` (`str`): args[0] as the keyword
+- `context` (`str`): Reply with You have said args[0] for "value" times.
 
 <a id="chatbot.delete"></a>
 
@@ -107,10 +112,10 @@ def delete(update: Update, context: CallbackContext) -> None
 
 Delete a message when the command /delete is issued.
 
-:param: args[0] as the keyword
-:return: You have deleted <keyword>.
-:rtype: reply_text
+**Arguments**:
 
+- `update` (`str`): args[0] as the keyword
+- `context` (`str`): Reply with You have deleted "keyword".
 
 <a id="chatbot.set"></a>
 
@@ -122,10 +127,10 @@ def set(update: Update, context: CallbackContext) -> None
 
 Set args[0] to args[1] when the command /set is issued.
 
-:param: args[0] as the keyword to be changed, args[1] as the new keyword
-:return: args[0] changed to args[1]
-:rtype: reply_text
+**Arguments**:
 
+- `update` (`str`): args[0] as the keyword to be changed, args[1] as the new keyword
+- `context` (`str`): Reply with args[0] changed to args[1]
 
 <a id="chatbot.get"></a>
 
@@ -137,8 +142,8 @@ def get(update: Update, context: CallbackContext) -> None
 
 Get the number of occurence with keyword: args[0] when the command /get is issued.
 
-:param: args[0] as the keyword
-:return: Number of occurence of the keyword.
-:rtype: reply_text
+**Arguments**:
 
+- `update` (`str`): args[0] as the keyword
+- `context` (`str`): Reply with Number of occurence of the keyword.
 
