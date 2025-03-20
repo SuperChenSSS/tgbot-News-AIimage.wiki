@@ -43,6 +43,23 @@ Submits a message to either ChatGPT or Gemini API based on the specified model t
 
 # chatbot
 
+<a id="chatbot.app"></a>
+
+#### app
+
+Flask app instance
+
+<a id="chatbot.health_check"></a>
+
+#### health\_check
+
+```python
+@app.route("/health_cmy")
+def health_check()
+```
+
+Health check endpoint.
+
 <a id="chatbot.set_bot_commands"></a>
 
 #### set\_bot\_commands
