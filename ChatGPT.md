@@ -29,7 +29,7 @@ Submits a message to either ChatGPT or Gemini API based on the specified model t
 **Arguments**:
 
 - `message` (`str`): The message to send to the API.
-- `model` (`str`): The type of model to use ("chatgpt" or "gemini"). Defaults to "chatgpt".
+- `model` (`str`): The type of model to use ("chatgpt" or "gemini"). Defaults to "gemini".
 
 **Raises**:
 

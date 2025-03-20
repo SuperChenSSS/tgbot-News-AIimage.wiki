@@ -49,16 +49,6 @@ def split_message(text, max_length=TELEGRAM_MAX_MESSAGE_LENGTH)
 
 Splits a long message into multiple messages of a maximum length.
 
-<a id="chatbot.escape_markdown_v2"></a>
-
-#### escape\_markdown\_v2
-
-```python
-def escape_markdown_v2(text)
-```
-
-Escapes reserved characters for Telegram's MarkdownV2.
-
 <a id="chatbot.echo"></a>
 
 #### echo
