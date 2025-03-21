@@ -1,3 +1,17 @@
+<a id="Format_md"></a>
+
+# Format\_md
+
+<a id="Format_md.md_convert"></a>
+
+#### md\_convert
+
+```python
+def md_convert(text)
+```
+
+Convert markdown text to Telegram markdownV2 format.
+
 <a id="ChatGPT_HKBU"></a>
 
 # ChatGPT\_HKBU
