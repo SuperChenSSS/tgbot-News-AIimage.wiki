@@ -128,6 +128,10 @@ Greetings with hello with /hello "keyword".
 - `update` (`str`): not using the input for this function
 - `context` (`str`): Reply with Good day, "keyword"!
 
+<a id="news"></a>
+
+# news
+
 <a id="mysql_db"></a>
 
 # mysql\_db
