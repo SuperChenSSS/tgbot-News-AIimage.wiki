@@ -2,6 +2,26 @@
 
 # ai\_image
 
+<a id="ai_image.mount_s3"></a>
+
+#### mount\_s3
+
+```python
+def mount_s3(file_name, data)
+```
+
+Mounts the file to S3 bucket.
+
+<a id="ai_image.generate_img"></a>
+
+#### generate\_img
+
+```python
+def generate_img(command="")
+```
+
+Generates an image using the Gemini API.
+
 <a id="ChatGPT_HKBU"></a>
 
 # ChatGPT\_HKBU
@@ -132,9 +152,49 @@ Greetings with hello with /hello "keyword".
 
 # news
 
+<a id="news.latest_news"></a>
+
+#### latest\_news
+
+```python
+def latest_news(con="", num_max=10)
+```
+
+Fetch the latest news from Google News using SerpAPI.
+
 <a id="mysql_db"></a>
 
 # mysql\_db
+
+<a id="mysql_db.connect_sql"></a>
+
+#### connect\_sql
+
+```python
+def connect_sql()
+```
+
+Create and connect to the MySQL database.
+
+<a id="mysql_db.fetch_data"></a>
+
+#### fetch\_data
+
+```python
+def fetch_data(pool, query, args=None)
+```
+
+Fetch the data from DB based on Query.
+
+<a id="mysql_db.insert_news"></a>
+
+#### insert\_news
+
+```python
+def insert_news(table, connection, data)
+```
+
+Insert news data into the database.
 
 <a id="mysql_db.insert_db"></a>
 
@@ -144,11 +204,25 @@ Greetings with hello with /hello "keyword".
 def insert_db(table, connection, timestamp, command, filename)
 ```
 
-向数据库中插入数据。
+Insert data (timestamp, command, filename) into the database.
 
-参数:
-    connection: pymysql 连接。
-    timestamp (datetime): 时间戳。
-    command (str): 命令。
-    filename (str): 文件名。
+<a id="mysql_db.news_db"></a>
+
+#### news\_db
+
+```python
+def news_db(connection, table, number, model="gemini")
+```
+
+Generates a summary of the latest news from the database.
+
+<a id="mysql_db.gpt_summary"></a>
+
+#### gpt\_summary
+
+```python
+def gpt_summary(connection, table, number, model)
+```
+
+Generates a summary of history images from the database.
 
