@@ -1,26 +1,66 @@
-<a id="ai_image"></a>
+<a id="mysql_db"></a>
 
-# ai\_image
+# mysql\_db
 
-<a id="ai_image.mount_s3"></a>
+<a id="mysql_db.connect_sql"></a>
 
-#### mount\_s3
-
-```python
-def mount_s3(file_name, data)
-```
-
-Mounts the file to S3 bucket.
-
-<a id="ai_image.generate_img"></a>
-
-#### generate\_img
+#### connect\_sql
 
 ```python
-def generate_img(command="")
+def connect_sql()
 ```
 
-Generates an image using the Gemini API.
+Create and connect to the MySQL database.
+
+<a id="mysql_db.fetch_data"></a>
+
+#### fetch\_data
+
+```python
+def fetch_data(pool, query, args=None)
+```
+
+Fetch the data from DB based on Query.
+
+<a id="mysql_db.insert_news"></a>
+
+#### insert\_news
+
+```python
+def insert_news(table, connection, data)
+```
+
+Insert news data into the database.
+
+<a id="mysql_db.insert_db"></a>
+
+#### insert\_db
+
+```python
+def insert_db(table, connection, timestamp, command, filename)
+```
+
+Insert data (timestamp, command, filename) into the database.
+
+<a id="mysql_db.news_db"></a>
+
+#### news\_db
+
+```python
+def news_db(connection, table, number, model="gemini")
+```
+
+Generates a summary of the latest news from the database.
+
+<a id="mysql_db.gpt_summary"></a>
+
+#### gpt\_summary
+
+```python
+def gpt_summary(connection, table, number, model)
+```
+
+Generates a summary of history images from the database.
 
 <a id="ChatGPT_HKBU"></a>
 
@@ -62,6 +102,20 @@ Submits a message to either ChatGPT or Gemini API based on the specified model t
 **Returns**:
 
 `str`: The response from the API, or an error message.
+
+<a id="news"></a>
+
+# news
+
+<a id="news.latest_news"></a>
+
+#### latest\_news
+
+```python
+def latest_news(con="", num_max=10)
+```
+
+Fetch the latest news from Google News using SerpAPI.
 
 <a id="chatbot"></a>
 
@@ -148,81 +202,27 @@ Greetings with hello with /hello "keyword".
 - `update` (`str`): not using the input for this function
 - `context` (`str`): Reply with Good day, "keyword"!
 
-<a id="news"></a>
+<a id="ai_image"></a>
 
-# news
+# ai\_image
 
-<a id="news.latest_news"></a>
+<a id="ai_image.mount_s3"></a>
 
-#### latest\_news
-
-```python
-def latest_news(con="", num_max=10)
-```
-
-Fetch the latest news from Google News using SerpAPI.
-
-<a id="mysql_db"></a>
-
-# mysql\_db
-
-<a id="mysql_db.connect_sql"></a>
-
-#### connect\_sql
+#### mount\_s3
 
 ```python
-def connect_sql()
+def mount_s3(file_name, data)
 ```
 
-Create and connect to the MySQL database.
+Mounts the file to S3 bucket.
 
-<a id="mysql_db.fetch_data"></a>
+<a id="ai_image.generate_img"></a>
 
-#### fetch\_data
+#### generate\_img
 
 ```python
-def fetch_data(pool, query, args=None)
+def generate_img(command="")
 ```
 
-Fetch the data from DB based on Query.
-
-<a id="mysql_db.insert_news"></a>
-
-#### insert\_news
-
-```python
-def insert_news(table, connection, data)
-```
-
-Insert news data into the database.
-
-<a id="mysql_db.insert_db"></a>
-
-#### insert\_db
-
-```python
-def insert_db(table, connection, timestamp, command, filename)
-```
-
-Insert data (timestamp, command, filename) into the database.
-
-<a id="mysql_db.news_db"></a>
-
-#### news\_db
-
-```python
-def news_db(connection, table, number, model="gemini")
-```
-
-Generates a summary of the latest news from the database.
-
-<a id="mysql_db.gpt_summary"></a>
-
-#### gpt\_summary
-
-```python
-def gpt_summary(connection, table, number, model)
-```
-
-Generates a summary of history images from the database.
+Generates an image using the Gemini API.
 
